@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
       addMessage("loading", "bot-message loading");
 
       try {
-        const API_KEY = "AIzaSyCQSWH14JcwsL_bw0n1AqBH6lQzCzc3NU0";
+        const API_KEY = "SUA_NOVA_CHAVE_API_VAI_AQUI";
         if (API_KEY === "SUA_NOVA_CHAVE_API_VAI_AQUI") {
           removeLoadingMessage();
           addMessage(
