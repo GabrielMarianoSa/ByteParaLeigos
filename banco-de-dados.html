@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banco de Dados - ByteParaLeigos</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <a href="index.html" class="logo">ByteParaLeigos</a>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="temas.html" class="active">Temas</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-title-section">
+        <div class="container" data-aos="fade-up"><h1>Banco de Dados</h1></div>
+      </section>
+      <section class="content-module" data-aos="fade-up" data-aos-delay="100">
+        <div class="container">
+          <h2>Assista e Entenda</h2>
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/XfO3TRvESBo"
+              title="O que são BANCOS DE DADOS?"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+      <section class="content-module" data-aos="fade-up">
+        <div class="container">
+          <h2>O que é isso, afinal?</h2>
+          <p>
+            Pense em um banco de dados como uma biblioteca gigante e super
+            organizada para informações digitais. Sua principal função é
+            <strong>armazenar, organizar e permitir a recuperação</strong> de
+            dados de forma rápida e segura. Tudo que você vê em um aplicativo —
+            seu perfil, suas fotos, os produtos de uma loja — está guardado em
+            um banco de dados.
+          </p>
+          <p>
+            Existem principalmente dois tipos: os
+            <strong>Relacionais (SQL)</strong>, que organizam os dados em
+            tabelas estruturadas (como planilhas do Excel que se conectam umas
+            às outras), e os <strong>Não-Relacionais (NoSQL)</strong>, que são
+            mais flexíveis e guardam dados em formatos como documentos
+            (parecidos com arquivos de texto), ideais para grandes volumes de
+            dados variados.
+          </p>
+          <h4>Para que servem?</h4>
+          <ul>
+            <li>
+              <strong>SQL (Linguagem de Consulta Estruturada):</strong> É a
+              "língua" que usamos para conversar com bancos de dados
+              relacionais, pedindo para inserir, atualizar, apagar ou consultar
+              informações.
+            </li>
+            <li>
+              <strong>Consistência de Dados:</strong> Garantem que a informação
+              seja precisa e confiável.
+            </li>
+            <li>
+              <strong>Escalabilidade:</strong> Permitem que aplicações cresçam e
+              sirvam milhões de usuários sem perder performance.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section
+        id="quiz-container"
+        class="content-module"
+        data-aos="fade-up"
+        data-quiz-id="bancoDeDados"
+      >
+        <div class="container">
+          <h2>Teste seu Conhecimento!</h2>
+          <div id="quiz-content">
+            <p id="pergunta" class="quiz-pergunta">Carregando pergunta...</p>
+            <div id="opcoes" class="quiz-opcoes"></div>
+            <p id="feedback" class="quiz-feedback"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="footer-contato">
+          <a href="mailto:marianogabriel2001@gmail.com" target="_blank"
+            >Email</a
+          >
+          <span>|</span>
+          <a
+            href="https://www.linkedin.com/in/gabriel-mariano-da-silva-dev/"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+        <p class="copyright-text">
+          © 2025 ByteParaLeigos - Gabriel Mariano da Silva. Todos os direitos
+          reservados.
+        </p>
+      </div>
+    </footer>
+    <div id="chatbot-container">
+      <div id="chatbot-tooltip">Dúvidas? Pode me perguntar! :)</div>
+      <div id="chatbot-window">
+        <div class="chatbot-header">
+          Byte Explica<button id="close-chatbot-btn">&times;</button>
+        </div>
+        <div id="chatbot-messages">
+          <div class="message bot-message">
+            Olá! Sou o Byte Explica. Pergunte-me qualquer coisa sobre
+            tecnologia!
+          </div>
+        </div>
+        <div class="chatbot-input-container">
+          <input
+            type="text"
+            id="chatbot-input"
+            placeholder="Digite sua pergunta..."
+          /><button id="chatbot-send-btn">Enviar</button>
+        </div>
+      </div>
+      <button id="open-chatbot-btn">🤖</button>
+    </div>
+    <script src="/scripts/scripts.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true });
+    </script>
+  </body>
+</html>

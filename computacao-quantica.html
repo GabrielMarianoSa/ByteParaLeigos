@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computação Quântica - ByteParaLeigos</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <a href="index.html" class="logo">ByteParaLeigos</a>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="temas.html" class="active">Temas</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-title-section">
+        <div class="container" data-aos="fade-up">
+          <h1>Computação Quântica</h1>
+        </div>
+      </section>
+      <section class="content-module" data-aos="fade-up" data-aos-delay="100">
+        <div class="container">
+          <h2>Assista e Entenda</h2>
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/92eSz2X0AlU"
+              title="O que é Computação Quântica? | Explicando"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+      <section class="content-module" data-aos="fade-up">
+        <div class="container">
+          <h2>O que é isso, afinal?</h2>
+          <p>
+            A computação quântica é uma área revolucionária que usa os
+            princípios da mecânica quântica para processar informações. Pense
+            assim: seu computador agora usa "bits", que são como interruptores
+            de luz (ou estão ligados, <strong>1</strong>, ou desligados,
+            <strong>0</strong>).
+          </p>
+          <p>
+            Já os computadores quânticos usam <strong>"qubits"</strong>. Um
+            qubit pode ser 0, 1, ou <strong>ambos ao mesmo tempo</strong> (um
+            estado chamado de superposição). Isso permite que eles explorem
+            milhões de possibilidades simultaneamente, resolvendo problemas que
+            levariam uma eternidade para os supercomputadores mais potentes de
+            hoje.
+          </p>
+          <h4>Principais Conceitos:</h4>
+          <ul>
+            <li>
+              <strong>Superposição:</strong> A capacidade de um qubit existir em
+              múltiplos estados ao mesmo tempo.
+            </li>
+            <li>
+              <strong>Emaranhamento:</strong> Dois qubits podem ser
+              "emaranhados", o que significa que o estado de um afeta
+              instantaneamente o outro, não importa a distância. Einstein chamou
+              isso de "ação fantasmagórica à distância".
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section
+        id="quiz-container"
+        class="content-module"
+        data-aos="fade-up"
+        data-quiz-id="quantum"
+      >
+        <div class="container">
+          <h2>Teste seu Conhecimento!</h2>
+          <div id="quiz-content">
+            <p id="pergunta" class="quiz-pergunta">Carregando pergunta...</p>
+            <div id="opcoes" class="quiz-opcoes"></div>
+            <p id="feedback" class="quiz-feedback"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="footer-contato">
+          <a href="mailto:marianogabriel2001@gmail.com" target="_blank"
+            >Email</a
+          >
+          <span>|</span>
+          <a
+            href="https://www.linkedin.com/in/gabriel-mariano-da-silva-dev/"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+        <p class="copyright-text">
+          © 2025 ByteParaLeigos - Gabriel Mariano da Silva. Todos os direitos
+          reservados.
+        </p>
+      </div>
+    </footer>
+    <div id="chatbot-container">
+      <div id="chatbot-tooltip">Dúvidas? Pode me perguntar! :)</div>
+      <div id="chatbot-window">
+        <div class="chatbot-header">
+          Byte Explica<button id="close-chatbot-btn">&times;</button>
+        </div>
+        <div id="chatbot-messages">
+          <div class="message bot-message">
+            Olá! Sou o Byte Explica. Pergunte-me qualquer coisa sobre
+            tecnologia!
+          </div>
+        </div>
+        <div class="chatbot-input-container">
+          <input
+            type="text"
+            id="chatbot-input"
+            placeholder="Digite sua pergunta..."
+          /><button id="chatbot-send-btn">Enviar</button>
+        </div>
+      </div>
+      <button id="open-chatbot-btn">🤖</button>
+    </div>
+    <script src="/scripts/scripts.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true });
+    </script>
+  </body>
+</html>

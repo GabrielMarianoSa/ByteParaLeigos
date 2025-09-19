@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temas - ByteParaLeigos</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <a href="index.html" class="logo">ByteParaLeigos</a>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="temas.html" class="active">Temas</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-title-section">
+        <div class="container" data-aos="fade-up">
+          <h1>Explore Nossos Temas</h1>
+          <p>Clique em um tema abaixo para mergulhar no conhecimento.</p>
+        </div>
+      </section>
+      <section class="temas-section">
+        <div class="container">
+          <div class="grid-temas">
+            <a
+              href="computacao-quantica.html"
+              class="cartao-tema quantum"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <img
+                src="/assets/quantum.png"
+                alt="Imagem sobre Computação Quântica"
+                class="imagem-tema"
+              />
+              <div class="cartao-tema-conteudo">
+                <h3>Computação Quântica</h3>
+                <p>Entenda os princípios da computação do futuro.</p>
+              </div>
+            </a>
+            <a
+              href="machine-learning-ia.html"
+              class="cartao-tema ia"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <img
+                src="/assets/machine.png"
+                alt="Imagem sobre Machine Learning e IA"
+                class="imagem-tema"
+              />
+              <div class="cartao-tema-conteudo">
+                <h3>Machine Learning e IA</h3>
+                <p>Descubra como as máquinas aprendem e tomam decisões.</p>
+              </div>
+            </a>
+            <a
+              href="programacao.html"
+              class="cartao-tema programacao"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <img
+                src="/assets/pro.avif"
+                alt="Imagem sobre Programação"
+                class="imagem-tema"
+              />
+              <div class="cartao-tema-conteudo">
+                <h3>Programação</h3>
+                <p>
+                  Os fundamentos para você começar a criar seus próprios
+                  projetos.
+                </p>
+              </div>
+            </a>
+            <a
+              href="banco-de-dados.html"
+              class="cartao-tema banco"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <img
+                src="/assets/banco.jpg"
+                alt="Imagem sobre Banco de Dados"
+                class="imagem-tema"
+              />
+              <div class="cartao-tema-conteudo">
+                <h3>Banco de Dados</h3>
+                <p>Onde e como a informação digital do mundo é guardada.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="footer-contato">
+          <a href="mailto:marianogabriel2001@gmail.com" target="_blank"
+            >Email</a
+          >
+          <span>|</span>
+          <a
+            href="https://www.linkedin.com/in/gabriel-mariano-da-silva-dev/"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+        <p class="copyright-text">
+          © 2025 ByteParaLeigos - Gabriel Mariano da Silva. Todos os direitos
+          reservados.
+        </p>
+      </div>
+    </footer>
+    <div id="chatbot-container">
+      <div id="chatbot-tooltip">Dúvidas? Pode me perguntar! :)</div>
+      <div id="chatbot-window">
+        <div class="chatbot-header">
+          Byte Explica<button id="close-chatbot-btn">&times;</button>
+        </div>
+        <div id="chatbot-messages">
+          <div class="message bot-message">
+            Olá! Sou o Byte Explica. Pergunte-me qualquer coisa sobre
+            tecnologia!
+          </div>
+        </div>
+        <div class="chatbot-input-container">
+          <input
+            type="text"
+            id="chatbot-input"
+            placeholder="Digite sua pergunta..."
+          /><button id="chatbot-send-btn">Enviar</button>
+        </div>
+      </div>
+      <button id="open-chatbot-btn">🤖</button>
+    </div>
+    <script src="/scripts/scripts.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programação - ByteParaLeigos</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <a href="index.html" class="logo">ByteParaLeigos</a>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="temas.html" class="active">Temas</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-title-section">
+        <div class="container" data-aos="fade-up"><h1>Programação</h1></div>
+      </section>
+      <section class="content-module" data-aos="fade-up" data-aos-delay="100">
+        <div class="container">
+          <h2>Assista e Entenda</h2>
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/zwdWXgZ-xGM"
+              title="O que é Programação? // Dicionário do Programador"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+      <section class="content-module" data-aos="fade-up">
+        <div class="container">
+          <h2>O que é isso, afinal?</h2>
+          <p>
+            Programação é a arte de dar instruções para um computador. Pense
+            nisso como escrever uma receita de bolo: você lista os ingredientes
+            e o passo a passo em uma linguagem que o cozinheiro (o computador)
+            entende perfeitamente para chegar a um resultado final.
+          </p>
+          <p>
+            Essas "receitas" são chamadas de <strong>código-fonte</strong>, e as
+            "linguagens" que usamos para escrevê-las são as
+            <strong>linguagens de programação</strong>, como JavaScript, Python,
+            C++, entre outras. Cada uma tem suas próprias regras (sintaxe) e é
+            boa para um tipo diferente de tarefa.
+          </p>
+          <h4>Pilares da Programação:</h4>
+          <ul>
+            <li>
+              <strong>Variáveis:</strong> "Caixinhas" onde guardamos
+              informações, como um número, um texto ou um valor
+              verdadeiro/falso.
+            </li>
+            <li>
+              <strong>Estruturas de Controle:</strong> Comandos que controlam o
+              fluxo do programa, como "SE isso for verdade, FAÇA aquilo"
+              (condicionais) ou "REPITA essa tarefa 10 vezes" (loops).
+            </li>
+            <li>
+              <strong>Funções:</strong> Blocos de código reutilizáveis que
+              realizam uma tarefa específica. Em vez de escrever o mesmo código
+              várias vezes, você apenas "chama" a função.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section
+        id="quiz-container"
+        class="content-module"
+        data-aos="fade-up"
+        data-quiz-id="programacao"
+      >
+        <div class="container">
+          <h2>Teste seu Conhecimento!</h2>
+          <div id="quiz-content">
+            <p id="pergunta" class="quiz-pergunta">Carregando pergunta...</p>
+            <div id="opcoes" class="quiz-opcoes"></div>
+            <p id="feedback" class="quiz-feedback"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="footer-contato">
+          <a href="mailto:marianogabriel2001@gmail.com" target="_blank"
+            >Email</a
+          >
+          <span>|</span>
+          <a
+            href="https://www.linkedin.com/in/gabriel-mariano-da-silva-dev/"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+        <p class="copyright-text">
+          © 2025 ByteParaLeigos - Gabriel Mariano da Silva. Todos os direitos
+          reservados.
+        </p>
+      </div>
+    </footer>
+    <div id="chatbot-container">
+      <div id="chatbot-tooltip">Dúvidas? Pode me perguntar! :)</div>
+      <div id="chatbot-window">
+        <div class="chatbot-header">
+          Byte Explica<button id="close-chatbot-btn">&times;</button>
+        </div>
+        <div id="chatbot-messages">
+          <div class="message bot-message">
+            Olá! Sou o Byte Explica. Pergunte-me qualquer coisa sobre
+            tecnologia!
+          </div>
+        </div>
+        <div class="chatbot-input-container">
+          <input
+            type="text"
+            id="chatbot-input"
+            placeholder="Digite sua pergunta..."
+          /><button id="chatbot-send-btn">Enviar</button>
+        </div>
+      </div>
+      <button id="open-chatbot-btn">🤖</button>
+    </div>
+    <script src="/scripts/scripts.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true });
+    </script>
+  </body>
+</html>
